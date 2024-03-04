@@ -26,10 +26,4 @@ landscape. It caters to the discerning needs of modern travelers by amalgamating
 convenience, information accessibility, and efficient booking processes within a single, 
 cohesive platform.
 
- ## 3.2 Module Description
-The module implements the Knuth-Morris-Pratt (KMP) pattern matching algorithm. The 
-main functionalities include generating the prefix-suffix array for a given pattern and then 
-using it to perform pattern matching in a given text. Allow users to interact with the room 
-booking by booking and canceling rooms. The module implements a simple food ordering 
-system with a menu, the ability to add food items to an order, display the order, and 
-calculate the total amount to be paid.
+ 
