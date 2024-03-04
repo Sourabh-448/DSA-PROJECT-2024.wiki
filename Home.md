@@ -1,4 +1,11 @@
 #  DIGITAL EVOLUTION IN MATHERAN
+***
+
+
+# OWNER
+* NAME:SOURABH NAYAK
+* EDUCATION: COMPUTER SCIENCE ENGINEERING
+* STUDENT AT KLE TECHNOLOGICAL UNIVERSITY,BELAGAVI
 
 ## 2. Introduction
 The "Digital Evolution of Matheran" program stands as a comprehensive console-based 
@@ -11,12 +18,14 @@ serene landscapes and pristine environs. This digital platform seeks to revoluti
 way users interact with and explore Matheran by providing an integrated solution for 
 account management, hotel bookings, and accessing pertinent information about the 
 locale's attractions.
+
 ## 3. Problem Statement
 This innovative program aspires to redefine the conventional travel experience, providing 
 an all-encompassing digital solution tailored to the unique nuances of Matheran's tourism 
 landscape. It caters to the discerning needs of modern travelers by amalgamating 
 convenience, information accessibility, and efficient booking processes within a single, 
 cohesive platform.
+
  ## 3.2 Module Description
 The module implements the Knuth-Morris-Pratt (KMP) pattern matching algorithm. The 
 main functionalities include generating the prefix-suffix array for a given pattern and then 
